@@ -1,0 +1,14 @@
+# Take-home prompt contains personal email & redemption code — never commit
+project-description.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+*.swp
